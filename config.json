@@ -2,7 +2,7 @@
   "spider": "../jar/spider.jar;md5;c2ffa27a32db683a596e144b0d21561a",
   "sites": [
     {
-	    "key": "ffzy_csp",
+	  "key": "ffzy_csp",
       "name": "非凡資源",
       "type": 3,
       "api": "csp_XBPQ",
