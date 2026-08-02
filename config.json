@@ -1,15 +1,6 @@
 {
   "spider": "../jar/spider.jar;md5;c2ffa27a32db683a596e144b0d21561a",
   "sites": [
-	{
-	  "key": "ffzy_csp",
-	  "name": "非凡資源",
-	  "type": 1,
-	  "api": "http://api.ffzyapi.com/api.php/provide/vod",
-	  "searchable": 1,
-	  "quickSearch": 1,
-	  "filterable": 1
-	},
     {
       "key": "Intruduce",
       "name": "网盘设置",
@@ -301,5 +292,14 @@
       "changeable": 1,
       "ext": {}
     }
+	{
+	  "key": "lzzy_xml",
+	  "name": "量子資源",
+	  "type": 1,
+	  "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml",
+	  "searchable": 1,
+	  "quickSearch": 1,
+	  "filterable": 1
+	},  
   ]
 }
