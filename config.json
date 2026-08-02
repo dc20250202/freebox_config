@@ -291,7 +291,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {}
-    }
+	},
 	{
 	  "key": "lzzy_xml",
 	  "name": "量子資源",
@@ -300,6 +300,6 @@
 	  "searchable": 1,
 	  "quickSearch": 1,
 	  "filterable": 1
-	},  
+	}
   ]
 }
