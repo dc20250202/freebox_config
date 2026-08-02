@@ -2,6 +2,16 @@
   "spider": "../jar/spider.jar;md5;c2ffa27a32db683a596e144b0d21561a",
   "sites": [
     {
+	    "key": "ffzy_csp",
+      "name": "非凡資源",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {"站點API": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml"}
+	  },
+    {
       "key": "Intruduce",
       "name": "网盘设置",
       "type": 3,
